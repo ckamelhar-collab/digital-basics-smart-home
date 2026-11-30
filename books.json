@@ -1,0 +1,23 @@
+{
+  "_note": "Source of the 'Learn Home Assistant step by step' list in plugin/README.md. Edit here, then run: python tools/render_books.py",
+  "titles": {
+    "beginners": "Home Assistant Smart Home for Beginners",
+    "recipes": "Home Assistant Recipes: 40 Working Automations",
+    "energy-nl": "Slim energiebeheer met Home Assistant"
+  },
+  "books": [
+    {"book": "beginners", "lang": "English", "store": "amazon.com", "asin": "B0GH15PC62", "url": "https://www.amazon.com/dp/B0GH15PC62?maas=maas_adg_403BD636DB2D1ED2337171EE3FE44F02_afap_abs&ref_=aa_maas&tag=maas"},
+    {"book": "beginners", "lang": "German", "store": "amazon.de", "asin": "B0HM2594DZ"},
+    {"book": "beginners", "lang": "Dutch", "store": "amazon.nl", "asin": "B0HP8SMMPJ"},
+    {"book": "beginners", "lang": "French", "store": "amazon.fr", "asin": "B0HP8978C1"},
+    {"book": "beginners", "lang": "Spanish", "store": "amazon.es", "asin": "B0HP3X89RS"},
+    {"book": "beginners", "lang": "Italian", "store": "amazon.it", "asin": "B0HQ1J7WVJ"},
+    {"book": "beginners", "lang": "Danish", "store": "amazon.de", "asin": "B0HSNRW8JB"},
+    {"book": "beginners", "lang": "Norwegian", "store": "amazon.de", "asin": "B0HSPM2612"},
+    {"book": "beginners", "lang": "Swedish", "store": "amazon.se", "asin": "B0HRSM3HDQ", "format": "paperback"},
+    {"book": "beginners", "lang": "Polish", "store": "amazon.pl", "asin": "B0HQY1DXRC", "format": "paperback"},
+    {"book": "recipes", "lang": "English", "store": "amazon.com", "asin": "B0HFSNGFXZ", "url": "https://www.amazon.com/dp/B0HFSNGFXZ?maas=maas_adg_54B545C440D1764E08E582AAD1C92EAF_afap_abs&ref_=aa_maas&tag=maas"},
+    {"book": "recipes", "lang": "German", "store": "amazon.de", "asin": "B0HBRPRKLT"},
+    {"book": "recipes", "lang": "Dutch", "store": "amazon.nl", "asin": "B0HRS4Z1YV"}
+  ]
+}

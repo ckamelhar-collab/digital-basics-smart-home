@@ -20,6 +20,7 @@ On older versions, run `/plugin marketplace add ckamelhar-collab/digital-basics-
 |---|---|
 | `plugin/` | The plugin itself: five skills, Markdown only, no scripts. |
 | `tools/` | A YAML checker that runs automations and scripts through Home Assistant's own validators when the `homeassistant` Python package is installed. Not part of the plugin. |
+| `books.json` | The book list shown in the plugin README; `python tools/render_books.py` writes it into `plugin/README.md`. |
 | `tests/` | Checks every example in the skills against Home Assistant's validators and renders each template against fake states. |
 
 ## Support

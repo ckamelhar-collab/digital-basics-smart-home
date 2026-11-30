@@ -55,8 +55,10 @@ The plugin has no scripts. For maintainers and anyone who wants a deeper check, 
 
 The examples here come from the books by Digital Basics Press, which teach Home Assistant from a fresh install to working automations:
 
-- *Home Assistant Smart Home for Beginners* ([Amazon.com](https://www.amazon.com/dp/B0GH15PC62)); also in German ([Amazon.de](https://www.amazon.de/dp/B0HM2594DZ)), Dutch ([Amazon.nl](https://www.amazon.nl/dp/B0HP8SMMPJ)), French ([Amazon.fr](https://www.amazon.fr/dp/B0HP8978C1)), Spanish ([Amazon.es](https://www.amazon.es/dp/B0HP3X89RS)) and Italian ([Amazon.it](https://www.amazon.it/dp/B0HQ1J7WVJ)).
-- *Home Assistant Recipes: 40 Working Automations* ([Amazon.com](https://www.amazon.com/dp/B0HFSNGFXZ)).
+<!-- books:start -->
+- *Home Assistant Smart Home for Beginners* ([Amazon.com](https://www.amazon.com/dp/B0GH15PC62?maas=maas_adg_403BD636DB2D1ED2337171EE3FE44F02_afap_abs&ref_=aa_maas&tag=maas)); also in German ([Amazon.de](https://www.amazon.de/dp/B0HM2594DZ)), Dutch ([Amazon.nl](https://www.amazon.nl/dp/B0HP8SMMPJ)), French ([Amazon.fr](https://www.amazon.fr/dp/B0HP8978C1)), Spanish ([Amazon.es](https://www.amazon.es/dp/B0HP3X89RS)), Italian ([Amazon.it](https://www.amazon.it/dp/B0HQ1J7WVJ)), Danish ([Amazon.de](https://www.amazon.de/dp/B0HSNRW8JB)), Norwegian ([Amazon.de](https://www.amazon.de/dp/B0HSPM2612)), Swedish paperback ([Amazon.se](https://www.amazon.se/dp/B0HRSM3HDQ)) and Polish paperback ([Amazon.pl](https://www.amazon.pl/dp/B0HQY1DXRC)).
+- *Home Assistant Recipes: 40 Working Automations* ([Amazon.com](https://www.amazon.com/dp/B0HFSNGFXZ?maas=maas_adg_54B545C440D1764E08E582AAD1C92EAF_afap_abs&ref_=aa_maas&tag=maas)); also in German ([Amazon.de](https://www.amazon.de/dp/B0HBRPRKLT)) and Dutch ([Amazon.nl](https://www.amazon.nl/dp/B0HRS4Z1YV)).
+<!-- books:end -->
 - Free: a printable [Smart Home setup audit sheet](https://theskillmillbooks.com/bonus/home-assistant-smart-home/?utm_source=claude-plugin&utm_medium=readme&utm_campaign=smart-home-helper).
 
 ## Support
