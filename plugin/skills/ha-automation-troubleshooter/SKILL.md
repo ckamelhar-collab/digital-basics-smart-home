@@ -9,7 +9,7 @@ Work through the questions in order and stop at the first one that explains it. 
 
 ## 1. Did it start at all?
 
-- **Is it on?** An automation that is turned off never runs. It shows as disabled in Settings > Automations & scenes. If `HA_URL` / `HA_TOKEN` are set, read `automation.<name>`: state `on` or `off`, and the `last_triggered` attribute.
+- **Is it on?** An automation that is turned off never runs. It shows as disabled in Settings > Automations & scenes. Developer tools > States, filtered on `automation.`, shows each one's state (`on` / `off`) and its `last_triggered` attribute.
 - **Open the traces**: the automation > three-dot menu > Traces. No trace for the time it should have run means the trigger never fired: go to step 2. A trace that stops early means a condition or an action stopped it: go to step 3. Only the last 5 runs are kept unless the automation sets `trace: {stored_traces: 20}`.
 - **Was it edited in a file and not reloaded?** Changes to `automations.yaml` take effect only after Developer tools > YAML > Automations (reload) or a restart. Saving in the UI reloads by itself.
 
@@ -45,22 +45,15 @@ Read the trace step by step (the timeline view says which condition was false an
 - **Runs twice**: two automations do the same thing (search for the entity in Settings > Automations), or the same automation exists in both the UI and a YAML package.
 - **Random times**: a flaky sensor. Look at the history graph for short spikes, then add `for:` or a numeric threshold with a margin.
 
-## When you have read access (HA_URL and HA_TOKEN already set)
+## What to ask the person to paste
 
-Read-only calls you may run without asking again. Never call actions that change devices while troubleshooting unless the person asks you to.
+Everything needed can be copied from the Home Assistant screens. Never ask for passwords or access tokens.
 
-```bash
-# current state and last_triggered of one automation
-curl -s -H "Authorization: Bearer $HA_TOKEN" "$HA_URL/api/states/automation.hallway_light_on_motion"
-# the state of the trigger entity right now
-curl -s -H "Authorization: Bearer $HA_TOKEN" "$HA_URL/api/states/binary_sensor.hallway_motion"
-# history of the trigger entity since a time (ISO format)
-curl -s -H "Authorization: Bearer $HA_TOKEN" "$HA_URL/api/history/period/2026-01-01T06:00:00?filter_entity_id=binary_sensor.hallway_motion&minimal_response"
-# the error log
-curl -s -H "Authorization: Bearer $HA_TOKEN" "$HA_URL/api/error_log" | tail -n 80
-```
-
-Traces are not in this API; ask the person to open the trace and paste it (Traces > three-dot menu > Download trace).
+- The automation: three-dot menu > Edit in YAML, copy all.
+- The trace: the automation > three-dot menu > Traces, pick the run, three-dot menu > Download trace (or copy the step that failed from the timeline).
+- The trigger entity's current state and attributes: Developer tools > States, filter on the entity ID.
+- What happened around that time: the entity's History graph, or the Activity panel (Logbook).
+- Errors: Settings > System > Logs, the lines that mention the automation or the entity.
 
 ## Finish
 

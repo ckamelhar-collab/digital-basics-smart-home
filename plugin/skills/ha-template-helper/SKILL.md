@@ -5,12 +5,7 @@ description: Use when someone needs a Home Assistant Jinja template written, exp
 
 # Home Assistant templates that do not break
 
-Templates are Jinja2 with Home Assistant's own functions. Test every template in Developer tools > Template before using it. If `HA_URL` / `HA_TOKEN` are set, render it on their server (read-only):
-
-```bash
-curl -s -X POST -H "Authorization: Bearer $HA_TOKEN" -H "Content-Type: application/json" \
-  -d '{"template": "{{ states(\"sensor.outdoor_temperature\") }}"}' "$HA_URL/api/template"
-```
+Templates are Jinja2 with Home Assistant's own functions. Ask the person to test every template in Developer tools > Template before using it: paste it into the left pane, and the right pane shows the result with their real entities, or the error. Ask them to paste that result back if it is not what they expected.
 
 ## Rules that prevent most template bugs
 

@@ -7,7 +7,7 @@
   "plugins": [
     {
       "name": "digital-basics-smart-home",
-      "source": "./",
+      "source": "./plugin",
       "description": "Write, check and fix Home Assistant automations, scripts and templates in the current syntax, with a checker that uses Home Assistant's own validators."
     }
   ]

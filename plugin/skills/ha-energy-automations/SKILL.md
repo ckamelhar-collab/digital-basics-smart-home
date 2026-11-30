@@ -7,7 +7,7 @@ description: Use when someone wants Home Assistant to use solar power, a home ba
 
 ## First, learn their setup
 
-Ask (or read with the read-only state call if `HA_URL` / `HA_TOKEN` are set):
+Ask (the person can copy each of these from Developer tools > States):
 
 1. **The grid power sensor and its sign.** Most meters (P1 / DSMR readers, Shelly EM, inverter integrations) report import as positive and export as negative, but some report the opposite or use two separate sensors (power consumed and power produced). Get the entity ID and confirm the sign by asking what it shows at midday with the sun out. Never assume.
 2. **Units**: W or kW (a threshold of 1500 on a kW sensor never triggers).

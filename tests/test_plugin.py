@@ -10,7 +10,7 @@ to the expected value against fake states, including with a sensor unavailable;
 import asyncio, os, re, subprocess, sys, tempfile, textwrap
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CHECKER = os.path.join(ROOT, "skills", "ha-config-checker", "scripts", "check_ha_yaml.py")
+CHECKER = os.path.join(ROOT, "tools", "check_ha_yaml.py")
 failures = []
 
 
@@ -26,7 +26,7 @@ def run_checker(*args, stdin=None):
 
 
 # 1. every example is valid
-md = [os.path.join(ROOT, "skills", s) for s in (
+md = [os.path.join(ROOT, "plugin", "skills", s) for s in (
     "ha-automation-writer/references/syntax.md", "ha-energy-automations/SKILL.md", "ha-template-helper/SKILL.md")]
 code, out = run_checker("--markdown", *md)
 check("all examples accepted by HA validators", code == 0 and "accepted 9 of 9" in out and "control test passed" in out, out[-600:])
@@ -74,7 +74,7 @@ async def templates():
     def render(t):
         return template.Template(t, hass).async_render(parse_result=False).strip()
 
-    th = open(os.path.join(ROOT, "skills", "ha-template-helper", "SKILL.md"), encoding="utf8").read()
+    th = open(os.path.join(ROOT, "plugin", "skills", "ha-template-helper", "SKILL.md"), encoding="utf8").read()
     jinja = re.findall(r"```jinja\n(.*?)```", th, flags=re.S)
     check("3 jinja examples found", len(jinja) == 3, len(jinja))
     check("lights on count = 2", render(jinja[0]) == "2", render(jinja[0]))
@@ -83,7 +83,7 @@ async def templates():
     check("minutes since door changed renders a number", re.fullmatch(r"-?\d+(\.0)?", v) is not None, v)
 
     blocks = [yaml.safe_load(b) for b in re.findall(r"```yaml\n(.*?)```", th, flags=re.S)]
-    en = open(os.path.join(ROOT, "skills", "ha-energy-automations", "SKILL.md"), encoding="utf8").read()
+    en = open(os.path.join(ROOT, "plugin", "skills", "ha-energy-automations", "SKILL.md"), encoding="utf8").read()
     blocks += [yaml.safe_load(b) for b in re.findall(r"```yaml\n(.*?)```", en, flags=re.S) if b.startswith("template:")]
     from homeassistant.components.template import config as tconfig
     for i, b in enumerate(blocks):
