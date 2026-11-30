@@ -1,0 +1,13 @@
+{
+  "name": "digital-basics",
+  "owner": {
+    "name": "Digital Basics Press"
+  },
+  "plugins": [
+    {
+      "name": "digital-basics-smart-home",
+      "source": "./",
+      "description": "Write, check and fix Home Assistant automations, scripts and templates in the current syntax, with a checker that uses Home Assistant's own validators."
+    }
+  ]
+}

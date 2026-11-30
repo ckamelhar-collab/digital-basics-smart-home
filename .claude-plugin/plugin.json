@@ -1,0 +1,13 @@
+{
+  "name": "digital-basics-smart-home",
+  "displayName": "Smart Home Helper by Digital Basics",
+  "version": "0.1.0",
+  "description": "Write, check and fix Home Assistant automations, scripts and templates in the current YAML syntax. Includes a checker that runs your YAML through Home Assistant's own validators, a step-by-step troubleshooter for automations that do not fire, and energy automations for solar, batteries and dynamic tariffs.",
+  "author": {
+    "name": "Digital Basics Press",
+    "url": "https://theskillmillbooks.com/10-homeassistant-smarthome/bonus?utm_source=claude-plugin&utm_medium=plugin&utm_campaign=smart-home-helper"
+  },
+  "homepage": "https://github.com/ckamelhar-collab/digital-basics-smart-home",
+  "license": "MIT",
+  "keywords": ["home-assistant", "smart-home", "automation", "yaml", "jinja", "energy", "solar"]
+}
