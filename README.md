@@ -66,7 +66,7 @@ The examples here come from the books by Digital Basics Press, which teach Home 
 
 - *Home Assistant Smart Home for Beginners* ([Amazon.com](https://www.amazon.com/dp/B0GH15PC62)); also in German ([Amazon.de](https://www.amazon.de/dp/B0HM2594DZ)), Dutch ([Amazon.nl](https://www.amazon.nl/dp/B0HP8SMMPJ)), French ([Amazon.fr](https://www.amazon.fr/dp/B0HP8978C1)), Spanish ([Amazon.es](https://www.amazon.es/dp/B0HP3X89RS)) and Italian ([Amazon.it](https://www.amazon.it/dp/B0HQ1J7WVJ)).
 - *Home Assistant Recipes: 40 Working Automations* ([Amazon.com](https://www.amazon.com/dp/B0HFSNGFXZ)).
-- Free: the [30-day Home Assistant automation roadmap](https://theskillmillbooks.com/10-homeassistant-smarthome/bonus?utm_source=claude-plugin&utm_medium=readme&utm_campaign=smart-home-helper).
+- Free: a printable [Smart Home setup audit sheet](https://theskillmillbooks.com/bonus/home-assistant-smart-home/?utm_source=claude-plugin&utm_medium=readme&utm_campaign=smart-home-helper).
 
 ## Support
 

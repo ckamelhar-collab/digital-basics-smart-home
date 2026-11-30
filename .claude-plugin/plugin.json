@@ -5,7 +5,7 @@
   "description": "Write, check and fix Home Assistant automations, scripts and templates in the current YAML syntax. Includes a checker that runs your YAML through Home Assistant's own validators, a step-by-step troubleshooter for automations that do not fire, and energy automations for solar, batteries and dynamic tariffs.",
   "author": {
     "name": "Digital Basics Press",
-    "url": "https://theskillmillbooks.com/10-homeassistant-smarthome/bonus?utm_source=claude-plugin&utm_medium=plugin&utm_campaign=smart-home-helper"
+    "url": "https://theskillmillbooks.com/bonus/home-assistant-smart-home/?utm_source=claude-plugin&utm_medium=plugin&utm_campaign=smart-home-helper"
   },
   "homepage": "https://github.com/ckamelhar-collab/digital-basics-smart-home",
   "license": "MIT",
