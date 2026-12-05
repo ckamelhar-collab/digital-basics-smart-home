@@ -1,6 +1,6 @@
 # Current Home Assistant automation syntax
 
-Every example in this file was run through Home Assistant 2026.11's own automation and script validators (see the plugin README). Entity IDs are examples: replace them with the person's real ones.
+Every example in this file was run through Home Assistant 2026.12's own automation and script validators (see the plugin README). Entity IDs are examples: replace them with the person's real ones.
 
 ## Old form versus current form
 

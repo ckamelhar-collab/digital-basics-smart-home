@@ -49,7 +49,7 @@ The plugin has no scripts. For maintainers and anyone who wants a deeper check, 
 ## Requirements
 
 - Any Claude plan that supports plugins. Works in Claude Code, Cowork and claude.ai chat.
-- Examples are tested against Home Assistant 2026.11.
+- Examples are tested against Home Assistant 2026.12.
 
 ## Learn Home Assistant step by step
 

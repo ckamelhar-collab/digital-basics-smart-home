@@ -1,7 +1,7 @@
 {
   "name": "digital-basics-smart-home",
   "displayName": "Smart Home Helper by Digital Basics",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Write, check and fix Home Assistant automations, scripts and templates in the current YAML syntax. Catches the mistakes that silently break automations, walks through why an automation does not fire, and builds energy automations for solar, batteries and dynamic tariffs.",
   "author": {
     "name": "Digital Basics Press",
